@@ -44,6 +44,7 @@ pub struct RecallFromKamino<'info> {
     pub pool: Account<'info, Pool>,
 
     #[account(
+        mut,
         address = group.settlement_mint @ FloatError::InvalidSettlementMint
     )]
     pub settlement_mint: InterfaceAccount<'info, Mint>,
